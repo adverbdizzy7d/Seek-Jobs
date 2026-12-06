@@ -524,3 +524,8 @@ CrawlTime,jobID,duration_specified,duration_months,renewal_mentioned,start_speci
 "2026-12-05T19:13:12.3519668Z","96262723","True","6","False","True","","ASAP"
 "2026-12-05T19:14:38.0977798Z","96249462","False","0","False","False","","not specified"
 "2026-12-05T19:17:26.2015722Z","96242402","True","6","True","True","","Immediate consideration"
+"2026-12-06T01:27:45.2675115Z","96311768","False","0","False","False","","not specified"
+"2026-12-06T01:30:05.3583245Z","96299018","True","12","False","False","","not specified"
+"2026-12-06T01:33:46.2366564Z","96274634","True","12","False","False","","not specified"
+"2026-12-06T01:35:46.8709984Z","96265937","True","6","False","False","","not specified"
+"2026-12-06T01:36:17.7204793Z","96265422","True","6","False","True","","promptly"
