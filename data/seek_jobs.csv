@@ -619,3 +619,8 @@ CrawlTime,jobID,duration_specified,duration_months,renewal_mentioned,start_speci
 "2026-12-09T22:12:50.4338533Z","96331072","True","12","False","False","","not specified"
 "2026-12-09T22:13:09.0495795Z","96330155","False","0","False","True","","immediately"
 "2026-12-09T22:13:14.2778963Z","96330143","False","0","False","False","","not specified"
+"2026-12-10T10:18:39.6169496Z","96399799","True","12","False","False","","not specified"
+"2026-12-10T10:19:38.0979486Z","96397582","False","0","False","False","","not specified"
+"2026-12-10T10:20:27.5597330Z","96394028","True","24","False","False","","not specified"
+"2026-12-10T10:27:39.1184216Z","96367629","False","0","False","False","","not specified"
+"2026-12-10T10:29:49.9451014Z","96353213","False","0","False","False","","not specified"
